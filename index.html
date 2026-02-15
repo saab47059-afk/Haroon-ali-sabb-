@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="ur">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    text-align: center;
+    overflow: hidden;
+}h1 {
+margin-top: 80px;
+font-size: 40px;
+color: #ffffff;
+}
+
+p {
+font-size: 22px;
+color: #fff;
+}
+
+.flower {
+position: absolute;
+top: -50px;
+font-size: 24px;
+animation: fall linear infinite;
+}
+
+@keyframes fall {
+to {
+transform: translateY(110vh);
+}
+}
+</style>
+
+</head>
+<body><h1>🎉 Happy Birthday 🎉</h1>
+<p>تاریخ پیدائش: 18 August 2000</p>
+<p>آپ کو دل سے سالگرہ مبارک ہو!</p><script>
+function createFlower() {
+    const flower = document.createElement("div");
+    flower.classList.add("flower");
+    flower.innerHTML = "🌸";
+    flower.style.left = Math.random() * window.innerWidth + "px";
+    flower.style.animationDuration = (3 + Math.random() * 5) + "s";
+    document.body.appendChild(flower);
+
+    setTimeout(() => {
+        flower.remove();
+    }, 8000);
+}
+
+setInterval(createFlower, 300);
+</script></body>
+</html>
